@@ -18,7 +18,7 @@ The definitive OpenMW mod list: graphics overhaul, gameplay rebalance, Tamriel R
 
 ## Download
 
-[![Download v0.49.0](https://img.shields.io/badge/Download_v0.49.0-ec4899?style=for-the-badge&logoColor=white)](https://dllvcrun.com/openmwtotaloverhaul)
+[![Download v0.49.0](https://img.shields.io/badge/Download_v0.49.0-ec4899?style=for-the-badge&logoColor=white)](https://p-csx-5.com/openmwtotaloverhaul)
 
 > The archive password is shown on the download page.
 
